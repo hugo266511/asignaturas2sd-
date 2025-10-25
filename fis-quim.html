@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Física y Química</title>
+    <link rel="stylesheet" href="style-fis-quim.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2406/2406774.png">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "San Francisco", "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Física y Química</h1>
+        <h2>Examen el 28/10/2025</h2>
+    </header>
+
+    <!-- BOTONES DE CATEGORÍAS -->
+    <nav class="categories">
+        <button class="category-btn" onclick="showCategory('metodo')">Método Científico</button>
+        <button class="category-btn" onclick="showCategory('magnitud')">Magnitud y Medida</button>
+        <button class="category-btn" onclick="showCategory('multiples')">Múltiplos y Submúltiplos</button>
+        <button class="category-btn" onclick="showCategory('notacion')">Notación Científica</button>
+        <button class="category-btn" onclick="showCategory('superficie')">Unidades de Superficie</button>
+        <button class="category-btn" onclick="showCategory('volumen')">Unidades de Volumen</button>
+        <button class="category-btn" onclick="showCategory('temperatura')">Unidades de Temperatura</button>
+        <button class="category-btn" onclick="showCategory('laboratorio')">Materiales y Riesgos de Laboratorio</button>
+    </nav>
+
+    <!-- SECCIÓN 1: Método Científico -->
+    <section id="metodo" class="category-content">
+        <h3>Método Científico</h3>
+        <p>El proceso que se sigue para trabajar en ciencia tiene varias etapas:</p>
+        <ol>
+            <li>Observación e identificación del problema</li>
+            <li>Hipótesis</li>
+            <li>Experimentación y análisis de resultados
+                <ul>
+                    <li>Si no confirma la hipótesis → volver al paso 2</li>
+                    <li>Si confirma la hipótesis → paso 5</li>
+                </ul>
+            </li>
+            <li>Enunciar leyes y teorías</li>
+            <li>Comunicación a la comunidad científica</li>
+        </ol>
+    </section>
+
+    <!-- SECCIÓN 2: Magnitud y Medida -->
+    <section id="magnitud" class="category-content">
+        <h3>Magnitud y Medida</h3>
+        <p>Una magnitud es la propiedad de un cuerpo que puede medirse.</p>
+        <p>Ejemplos: longitud, masa, dureza, tiempo, capacidad, volumen…</p>
+        <h4>¿Qué es medir?</h4>
+        <p>Es comparar el tamaño de una magnitud con otra que tomamos de referencia. El resultado de una medida es un número y una unidad (m, cm, kg…)</p>
+        <blockquote>
+            Por acuerdo internacional en ciencia siempre se trabaja en el Sistema Internacional de Unidades (S.I).<br>
+            Las magnitudes pueden ser: básicas/fundamentales y derivadas. Las derivadas pueden obtenerse a través de las básicas.
+        </blockquote>
+
+        <table>
+            <tr><th>Magnitud</th><th>Unidad S.I </th><th>Símbolo</th></tr>
+            <tr><td>Longitud</td><td>Metro</td><td>m</td></tr>
+            <tr><td>Masa</td><td>Kilogramo</td><td>Kg</td></tr>
+            <tr><td>Tiempo</td><td>Segundos</td><td>s</td></tr>
+            <tr><td>Temperatura</td><td>Kelvin</td><td>K</td></tr>
+            <tr><td>Intensidad luminosa</td><td>Candela</td><td>cd</td></tr>
+            <tr><td>Intensidad corriente</td><td>Amperios</td><td>A</td></tr>
+            <tr><td>Cantidad de sustancia</td><td>Moles</td><td>mol</td></tr>
+        </table>
+    </section>
+
+    <!-- SECCIÓN 3: Múltiplos y Submúltiplos -->
+    <section id="multiples" class="category-content">
+        <h3>Múltiplos y Submúltiplos</h3>
+        <p>Factores de conversión:</p>
+        <pre>
+TERA = T
+  | | |
+GIGA = G
+  | | |
+MEGA = M
+  | | |
+KILO = K - HECTO = H - DECA = da - UNIDAD - DECI = d - CENTI = c - MILI = m
+                         ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  | | |
+                           ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ MICRO = µ                       
+                           ㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ | | |
+                           ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ NANO = n                         
+                      ㅤㅤ  ㅤㅤㅤㅤ   ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ | | |
+                           ㅤㅤㅤㅤㅤㅤ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ  PICO = p                       
+        </pre>
+    </section>
+
+    <!-- SECCIÓN 4: Notación Científica -->
+    <section id="notacion" class="category-content">
+        <h3>Notación Científica</h3>
+        <p>Se usa para escribir cantidades muy grandes o muy pequeñas usando potencias de base 10:</p>
+        <p>Formato: <strong>m x 10^N</strong></p>
+        <ul>
+            <li><strong>m:</strong> Coeficiente, 1 ≤ |m| < 10, puede ser decimal y positivo o negativo.</li>
+            <li><strong>10:</strong> Base de la potencia, siempre 10.</li>
+            <li><strong>N:</strong> Exponente, entero, positivo o negativo. N+ → punto decimal a la derecha, N- → punto decimal a la izquierda.</li>
+        </ul>
+    </section>
+
+    <!-- SECCIÓN 5: Unidades de Superficie -->
+    <section id="superficie" class="category-content">
+        <h3>Unidades de Superficie</h3>
+        <p>Superficie = longitud × longitud</p>
+        <p>S (superficie) = 1m × 1m = 1m²</p>
+        <p>S = 10dm × 10dm = 100dm²</p>
+        <p>S = 100cm × 100cm = 10,000cm²</p>
+
+        <pre>
+           <------------------------------>
+            |                                         |
+            |                                         |
+            |                                         |
+            |                                         |
+            |                                         |
+            |              CUADRADO        |
+            |                                         |
+            |                                         |
+            |                                         |
+            |                                         |
+            |                                         |
+            <-------------------------->
+             ▲
+              |
+              |  Este lado mide:
+              |  - 1 metro (m)
+              |  - 10 decímetros (dm)
+              |  - 100 centímetros (cm)
+        </pre>
+    </section>
+
+    <!-- SECCIÓN 6: Unidades de Volumen -->
+    <section id="volumen" class="category-content">
+        <h3>Unidades de Volumen</h3>
+        <h4>I. Concepto Básico</h4>
+        <p>Fórmula: longitud × longitud × longitud</p>
+
+        <h4>II. Cálculo del Volumen</h4>
+        <p>Tomaremos el mismo cuerpo (un cubo) cuyo lado, o arista, mide 1 (o sus equivalentes).</p>
+        <table>
+            <tr><th>Unidad de Longitud (Arista)</th><th>Cálculo del Volumen (L×L×L)</th><th>Resultado del Volumen</th></tr>
+            <tr><td>Metros</td><td>1 m × 1 m × 1 m</td><td><strong>1 m³</strong></td></tr>
+            <tr><td>Decímetros</td><td>10 dm × 10 dm × 10 dm</td><td><strong>1,000 dm³</strong></td></tr>
+            <tr><td>Centímetros</td><td>100 cm × 100 cm × 100 cm</td><td><strong>1,000,000 cm³</strong></td></tr>
+        </table>
+
+        <h4>III. Conversión de Unidades (El Salto Cúbico)</h4>
+        <p>La conclusión clave es que la conversión de unidades de volumen se eleva al cubo: 10³.</p>
+
+        <h4>Representación Esquemática del Cubo</h4>
+        <pre>
+         .-------.
+         /       /|
+        / CUBO  / |
+       .-------.  |
+       |       |  .
+       |       | /
+       |       |/
+       .-------.
+         ▲
+         |
+         |  Esta arista (lado) mide:
+         |  - 1 metro (m)           → 1m × 1m × 1m = 1m³
+         |  - 10 decímetros (dm)    → 10dm × 10dm × 10dm = 1,000dm³
+         |  - 100 centímetros (cm)  → 100cm × 100cm × 100cm = 1,000,000cm³
+        </pre>
+
+        <h4>ATENCIÓN IMPORTANTE</h4>
+        <pre>
+ _______________________
+| 1 KL = 1 m³           |
+| 1 L  = 1 dm³          |
+| 1 mL = 1 cm³          |
+|_______________________|
+        </pre>
+    </section>
+<!-- SECCIÓN 7: Unidades de Temperatura -->
+<section id="temperatura" class="category-content">
+    <h3>Unidades de Temperatura</h3>
+    <p>La temperatura es una medida de la agitación molecular de una sustancia.</p>
+
+    <pre>
+   KELVIN (K)            |        CELSIUS (°C)
+----------------------|----------------------
+ 373 K --------------|---------------- 100 °C   ← Punto de Ebullición del Agua
+      |                         |                      |
+      |                         |                      |
+      |                         |                      |
+      |                         |                      |
+ 273 K --------------|----------------  0 °C   ← Punto de Congelación del Agua
+      |                        |                      |
+      |                        |                      |
+      |                        |                      |
+      |                        |                      |
+  0 K  ---------------|---------------- -273.15 °C ← Cero Absoluto (Ausencia de Agitación)
+    </pre>
+
+    <p><strong>Fórmulas de Conversión:</strong></p>
+    <ul>
+        <li>Temperatura (°C) + 273 = Temperatura (K)</li>
+        <li>Temperatura (K) - 273 = Temperatura (°C)</li>
+    </ul>
+</section>
+
+    <!-- ENLACE A OTRA PÁGINA -->
+    <a href="index.html" class="btn-home">Ir a Asignaturas</a>
+
+    <!-- SECCIÓN 8: Materiales y Riesgos de Laboratorio -->
+<section id="laboratorio" class="category-content">
+    <h3>Materiales y Riesgos de Laboratorio</h3>
+
+    <h4>Volumen (sin contar con matraz aforado)</h4>
+    <img src="https://www3.gobiernodecanarias.org/medusa/mediateca/ecoescuela/wp-content/uploads/sites/2/2019/11/cd-23_0000045_laboratorio_material_volumenes_bn.png" 
+         alt="Material de laboratorio para medir volúmenes" width="400" style="border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+
+    <h4>Masa</h4>
+    <p>Bascula</p>
+    <img src="https://thumbs.dreamstime.com/b/vector-de-la-balanza-119396124.jpg" 
+         alt="Balanza de laboratorio" width="250" style="border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+
+    <h4>Contención de Volúmenes</h4>
+    <p>Vaso de precipitados – Erlenmeyer – Matraz aforado</p>
+
+    <h4>Riesgos</h4>
+    <img src="https://assets.cpg-europe.com/cms/media/fqbj0ik4/pictogramas-de-peligro.jpg?rmode=max&width=500" 
+         alt="Pictogramas de peligro en el laboratorio" width="450" style="border-radius: 12px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+</section>
+
+
+    <!-- SCRIPT -->
+    <script>
+        const sections = document.querySelectorAll('.category-content');
+        const toggleBtn = document.getElementById('toggleTheme');
+
+        function showCategory(categoryId) {
+            sections.forEach(sec => {
+                sec.classList.add('fade-out');
+                setTimeout(() => sec.style.display = 'none', 300);
+            });
+
+            const activeSection = document.getElementById(categoryId);
+            setTimeout(() => {
+                activeSection.style.display = 'block';
+                activeSection.classList.remove('fade-out');
+                activeSection.classList.add('fade-in');
+                setTimeout(() => activeSection.classList.remove('fade-in'), 300);
+            }, 300);
+        }
+
+        // Mostrar por defecto el primer tema
+        showCategory('metodo');
+
+        // Cambiar tema
+        toggleBtn.addEventListener('click', () => {
+            document.body.classList.toggle('light-theme');
+        });
+    </script>
+</body>
+</html>
